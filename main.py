@@ -1,3 +1,4 @@
+
 class  Personne:
     nom = 'samba'
 
@@ -11,4 +12,12 @@ print(Personne.nom)
 class Noel:
     pass
 
+
+def saluer(nom):
+    print("bonjours tous le monde ")
+    print("nom", nom )
+
+
+
+saluer('samba')
 
